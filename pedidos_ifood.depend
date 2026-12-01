@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1796158809 source:c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\fila.c
+	<stdio.h>
+	<stdlib.h>
+	"fila.h"
+
+1796158809 c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\fila.h
+	"pedido.h"
+
+1796158809 c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\pedido.h
+	<stddef.h>
+
+1796158809 source:c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\lista.c
+	<stdio.h>
+	<stdlib.h>
+	"lista.h"
+
+1796158809 c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\lista.h
+	"pedido.h"
+
+1796155186 source:c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"pedido.h"
+	"fila.h"
+	"lista.h"
+	"pilha.h"
+
+1796158809 c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\pilha.h
+	"pedido.h"
+
+1796158809 source:c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\pedido.c
+	<stdio.h>
+	"pedido.h"
+
+1796158809 source:c:\users\helen\onedrive\desktop\projetos helena\pedidos_ifood\pilha.c
+	<stdio.h>
+	<stdlib.h>
+	"pilha.h"
+
